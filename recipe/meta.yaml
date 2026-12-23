@@ -1,5 +1,5 @@
 {% set name = "pyee" %}
-{% set version = "16.1.1" %}
+{% set version = "16.1.2" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 2d72d5f560ee9091502ee07d2dcbecc9e90bc72e588ec877a9ba90e432a54438
+  sha256: 4f5a310ecb8200aa9c35ee9332c964ab3eb241f1572e7c259fe7050f5c9a62b8
 
 build:
   noarch: python
